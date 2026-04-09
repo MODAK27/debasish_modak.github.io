@@ -8,10 +8,8 @@ redirect_from:
 ---
 ## Hi, I'm Debasish Modak
 
-I'm a Master's student in Computer Eng/AI at USC with a background in machine learning, distributed systems, and large-scale backend engineering.
-## Transcript
+I'm a Master's student in Computer Eng/AI at USC with a background in machine learning, distributed systems, and large-scale backend engineering. [View Transcript](/files/transcript.pdf)
 
-[View Transcript](/files/transcript.pdf)
 I did my B.Tech in ECE from the very prestigious IIT Dhanbad India 21'
 
 Previously, I worked as a Member of Technical Staff(SDE2) at Salesforce, where I designed and built multi-tenant integration platforms, workflow orchestration systems, and ML-powered ranking and retrieval pipelines used in production.
